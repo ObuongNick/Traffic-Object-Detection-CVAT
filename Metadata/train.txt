@@ -1,0 +1,20 @@
+data/obj_train_data/Traffic14.jpeg
+data/obj_train_data/Traffic17.jpeg
+data/obj_train_data/Traffic18.jpeg
+data/obj_train_data/Traffic19.jpeg
+data/obj_train_data/Traffic20.jpeg
+data/obj_train_data/Traffic9.jpeg
+data/obj_train_data/traffic 23.jpeg
+data/obj_train_data/traffic 3.avif
+data/obj_train_data/traffic16.jpeg
+data/obj_train_data/traffic2.jpeg
+data/obj_train_data/traffic21.jpeg
+data/obj_train_data/traffic22.jpeg
+data/obj_train_data/traffic25.jpeg
+data/obj_train_data/traffic27.jpeg
+data/obj_train_data/traffic31.jpeg
+data/obj_train_data/traffic32.avif
+data/obj_train_data/traffic5.jpeg
+data/obj_train_data/traffic7.jpeg
+data/obj_train_data/traffic8.jpeg
+data/obj_train_data/trafic1.jpeg
